@@ -1,11 +1,11 @@
 import React from 'react'
-import Birthday from './Bdyas/Birthday';
+import Calculator from './Calculator'
 
 
 const App = () => {
   return (
    <>
-   <Birthday/>
+<Calculator/>
 
    </>
   )
